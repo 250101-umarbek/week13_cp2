@@ -1,0 +1,5 @@
+What is this course?|Object oriented programming.
+What is JavaFX?|A software platform for creating desktop applications.
+What is a class?|A blueprint for objects.
+What is an ArrayList?|A resizable array implementation of the List interface.
+What is an IDE?|An Integrated Development Environment.
